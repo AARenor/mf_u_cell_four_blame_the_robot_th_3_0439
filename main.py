@@ -8,7 +8,7 @@ TEXT = "I put the last pie somewhere safe. If you can read this, safe is current
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output")
 
 
 def main() -> None:
